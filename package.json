@@ -1,0 +1,24 @@
+{
+  "name": "testcase",
+  "version": "1.0.0",
+  "description": "this is my first implementation on jest to create a test case.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loganRp/TestCase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/loganRp/TestCase/issues"
+  },
+  "homepage": "https://github.com/loganRp/TestCase#readme",
+  "dependencies": {
+    "D": "^1.0.0",
+    "jest": "^30.0.5"
+  }
+}
